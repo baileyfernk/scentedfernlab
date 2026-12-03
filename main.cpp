@@ -47,10 +47,21 @@ void sum_evens() {
     (void)acc;
 }
 
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
 extern "C" int ivory_maple();
-extern "C" void frost_hollow();
-extern "C" void vivid_orbit();
-extern "C" void hidden_haven();
+extern "C" void verdant_quartz();
+extern "C" void bright_maple();
 
 int main() {
     fibonacci_sum();
@@ -59,8 +70,9 @@ int main() {
     leading_zeros();
     merge_text();
     sum_evens();
-    frost_hollow();
-    vivid_orbit();
-    hidden_haven();
+    double_value();
+    bit_flip();
+    verdant_quartz();
+    bright_maple();
     return ivory_maple();
 }
