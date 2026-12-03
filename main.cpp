@@ -40,13 +40,6 @@ void merge_text() {
     (void)joined;
 }
 
-void sum_evens() {
-    int values[5] = {2, 4, 6, 8, 10};
-    int acc = 0;
-    for (int i = 0; i < 5; ++i) acc += values[i];
-    (void)acc;
-}
-
 void double_value() {
     int x = 21;
     int doubled = x * 2;
@@ -60,8 +53,10 @@ void bit_flip() {
 }
 
 extern "C" int ivory_maple();
-extern "C" void verdant_quartz();
-extern "C" void bright_maple();
+extern "C" void verdant_spruce();
+extern "C" void sable_ripple();
+extern "C" void hidden_ember();
+extern "C" void eager_vale();
 
 int main() {
     fibonacci_sum();
@@ -69,10 +64,11 @@ int main() {
     count_down();
     leading_zeros();
     merge_text();
-    sum_evens();
     double_value();
     bit_flip();
-    verdant_quartz();
-    bright_maple();
+    verdant_spruce();
+    sable_ripple();
+    hidden_ember();
+    eager_vale();
     return ivory_maple();
 }
