@@ -33,20 +33,34 @@ void leading_zeros() {
     (void)zeros;
 }
 
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
 extern "C" int ivory_maple();
-extern "C" void frost_thorn();
-extern "C" void still_cove();
-extern "C" void noble_thorn();
-extern "C" void golden_haven();
+extern "C" void frost_hollow();
+extern "C" void vivid_orbit();
+extern "C" void hidden_haven();
 
 int main() {
     fibonacci_sum();
     xor_checksum();
     count_down();
     leading_zeros();
-    frost_thorn();
-    still_cove();
-    noble_thorn();
-    golden_haven();
+    merge_text();
+    sum_evens();
+    frost_hollow();
+    vivid_orbit();
+    hidden_haven();
     return ivory_maple();
 }
